@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #1d2733; }
+header { background: #1e3a5f; color: #fff; padding: 12px 24px; display: flex; justify-content: space-between; align-items: center; }
+header h1 { font-size: 18px; margin: 0; }
+main { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+.card { background: #fff; border-radius: 8px; padding: 16px 20px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+.auth { max-width: 360px; margin: 80px auto; display: flex; flex-direction: column; gap: 10px; }
+.center { text-align: center; margin-top: 80px; }
+input, select { padding: 8px; border: 1px solid #c5ccd3; border-radius: 6px; font-size: 14px; }
+button { background: #1e3a5f; color: #fff; border: 0; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+button.secondary { background: #e3e8ee; color: #1d2733; margin-right: 4px; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.row input[placeholder="Seminar topic title"], .row input[placeholder="Feedback"] { flex: 1; min-width: 160px; }
+.error { color: #b3261e; }
+.link { color: #1e3a5f; cursor: pointer; text-align: center; }
+.badge { padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #e3e8ee; }
+.badge.approved { background: #cdeed6; } .badge.rejected, .badge.withdrawn { background: #f6d0cd; } .badge.pending { background: #fdeebd; }
+.student { border-top: 1px solid #e3e8ee; padding: 10px 0; }
+.stats { display: flex; justify-content: space-around; text-align: center; }
+.stats div { display: flex; flex-direction: column; } .stats b { font-size: 28px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e3e8ee; }
